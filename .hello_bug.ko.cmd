@@ -1,0 +1,1 @@
+cmd_/root/repos/hello_bug_module/hello_bug.ko := arm-linux-gnueabihf-ld -r -EL -z noexecstack --no-warn-rwx-segments -T ./scripts/module-common.lds -T ./arch/arm/kernel/module.lds  --build-id  -o /root/repos/hello_bug_module/hello_bug.ko /root/repos/hello_bug_module/hello_bug.o /root/repos/hello_bug_module/hello_bug.mod.o ;  true
